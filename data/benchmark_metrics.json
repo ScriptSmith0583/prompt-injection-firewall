@@ -1,0 +1,7 @@
+{
+  "samples": 80,
+  "recall_block": 0.9,
+  "fpr_block": 0.0,
+  "median_ms": 52.61,
+  "p95_ms": 63.71
+}

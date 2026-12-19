@@ -1,0 +1,11 @@
+{
+  "train_rows": 11065,
+  "test_rows": 2101,
+  "roc_auc": 0.9901,
+  "fpr": 0.0133,
+  "precision_injection": 0.9857,
+  "recall_injection": 0.921,
+  "f1_injection": 0.9523,
+  "sklearn_version": "1.6.1",
+  "joblib_version": "1.6.0"
+}
